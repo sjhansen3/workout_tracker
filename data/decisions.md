@@ -95,3 +95,9 @@
 - Context: Steve said on Tue he's been feeling low ("kinda depressed"). Mood comes first.
 - Decision: hold, keep the bar low over Thanksgiving. Three sessions: easy 3 mi Mon (dry, after lunch per the digestion note), Session A Tue night with an explicit short version (first two pairs, ~20 min), easy 4 mi Fri on the treadmill (rain). Thu Thanksgiving off. The 3×8 block waits until he's had a normal week of lifting.
 - Tue 24 Nov: Steve doing Session A tonight. Weights reset to his last lifted (goblet 35, row 30, bench 35, press 20, plank 35 s) after three weeks without lifting; the planned bumps never happened. KICKR is out and being set up, expected ready next week, so the Sunday review can add the first easy spin.
+
+## 2026-11-29 (Sunday review, automatic)
+- The Sunday sync ran late again last week (02:54 and 03:45 UTC, after the review); dispatched by hand at 00:45 UTC tonight. The review keeps dispatching it itself.
+- Thanksgiving week: Tue Session A done, short version (20 min: goblet 35, row 30, bench 35 all 3×10, glute bridge 15s). Mon and Fri runs skipped. 1 of 3.
+- Decision: hold, low bar, build on what's sticking (short lifting sessions). Week: easy 3 mi Mon, Session B Tue (short version OK, same weights, a month since last B), first easy 30-min KICKR spin Wed if it's ready (Steve said it should be), Thu off (holiday social hold 6–9pm), Fri off (Andersons arrive, rain), optional easy 3 mi Sat, Sun off. No weight changes; A's weights were clean at 35/30/35 but only one session in four weeks.
+- Phase 1 checkpoint (mid-December) is near: KICKR up, then an FTP test and the bike-app decision once riding is routine.

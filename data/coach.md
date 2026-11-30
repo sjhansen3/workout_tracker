@@ -1,9 +1,9 @@
-Last week you did two things, and both were the right ones: a long easy run on a low day, and a beach session with your brother. The planned stuff slipped, and that's fine. When you're not feeling great, moving at all is the win.
+Thanksgiving week: one session, the short Session A on Tuesday (goblet squat, row and bench at 35/30/35, all clean tens). Short counted, and you showed up the night you said you would. The runs didn't happen; that's fine over a holiday.
 
-**This week is Thanksgiving, so it stays small:** an easy 3 mi Monday after lunch (cold, dry), a short Session A Tuesday night, a treadmill 4 mi Friday to shake off Thursday, and everything else off.
+**This week:** easy 3 mi Monday after lunch, Session B Tuesday (the short version counts), your first KICKR spin Wednesday if it's set up, then the rest of the week bends around the holiday social Thursday and the Andersons from Friday. An optional easy 3 Saturday if you want 30 minutes to yourself.
 
-**The short version counts.** Session A's first two pairs take about 20 minutes. Do those and stop if that's all there is. A short session done beats a long one skipped.
+**The KICKR:** first ride is just 30 easy minutes, no app needed, no test. The FTP test and the app decision come in a couple of weeks, once riding feels normal.
 
-**How you're feeling matters more than the plan.** If the low mood is still hanging around, say so here any time and I'll swap whatever's on the card for whatever you need that day: a long walk, a ride, the sauna.
+**What's working:** the short lifting sessions. We'll build from there rather than from the plan on paper.
 
-**Still open:** the pull-up bar, and the KICKR (December).
+**Still open:** whether the pull-up bar is up.

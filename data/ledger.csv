@@ -75,3 +75,13 @@ date,sport,app,title,minutes,venue,status,rpe,note
 2026-11-27,run,none,Easy run,40,treadmill,planned,,
 2026-11-28,rest,none,Off,0,home,planned,,
 2026-11-29,rest,none,Off,0,home,planned,,
+2026-11-23,run,none,Easy run,30,outside,skipped,,no Strava activity
+2026-11-24,strength,hevy,Hevy · Session A,20,home,done,,"short version: goblet 35, row 30, bench 35 all 3×10, glute bridge 15s"
+2026-11-27,run,none,Easy run,40,treadmill,skipped,,no Strava activity
+2026-11-30,run,none,Easy run,30,outside,planned,,
+2026-12-01,strength,hevy,Hevy · Session B,25,home,planned,,
+2026-12-02,bike,none,First KICKR spin,30,trainer,planned,,
+2026-12-03,rest,none,Off,0,home,planned,,
+2026-12-04,rest,none,Off,0,home,planned,,
+2026-12-05,run,none,Easy run (optional),30,outside,planned,,
+2026-12-06,rest,none,Off,0,home,planned,,

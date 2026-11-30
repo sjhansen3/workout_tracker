@@ -1,13 +1,13 @@
 {
-  "week_of": "2026-11-23",
+  "week_of": "2026-11-30",
   "phase": 1,
   "days": [
-    {"date": "2026-11-23", "sport": "run", "app": "none", "title": "Easy run", "miles": 3, "minutes": 30, "venue": "outside", "status": "planned", "note": "Cold but dry, high 30s by midday. Hat and gloves. After lunch, not early (your stomach). Record with Strava."},
-    {"date": "2026-11-24", "sport": "strength", "app": "hevy", "title": "Hevy · Session A", "minutes": 25, "venue": "home", "status": "planned", "note": "Open Hevy → \"Session A · Full body\". The short version counts: do the first two pairs and stop. Anything more is a bonus."},
-    {"date": "2026-11-25", "sport": "rest", "app": "none", "title": "Off", "minutes": 0, "venue": "home", "status": "planned", "note": ""},
-    {"date": "2026-11-26", "sport": "rest", "app": "none", "title": "Thanksgiving", "minutes": 0, "venue": "home", "status": "planned", "note": "Off. A walk after the meal if the family's up for it."},
-    {"date": "2026-11-27", "sport": "run", "app": "none", "title": "Easy run", "miles": 4, "minutes": 40, "venue": "treadmill", "status": "planned", "note": "Rain likely, so treadmill unless it's dry at midday. Easy, a good way to shake off Thursday. Record with Strava."},
-    {"date": "2026-11-28", "sport": "rest", "app": "none", "title": "Off", "minutes": 0, "venue": "home", "status": "planned", "note": "Backup day for Friday's run only."},
-    {"date": "2026-11-29", "sport": "rest", "app": "none", "title": "Off", "minutes": 0, "venue": "home", "status": "planned", "note": "Sauna if you get the chance."}
+    {"date": "2026-11-30", "sport": "run", "app": "none", "title": "Easy run", "miles": 3, "minutes": 30, "venue": "outside", "status": "planned", "note": "Dry, mid-30s. After lunch: hat, gloves. Record with Strava."},
+    {"date": "2026-12-01", "sport": "strength", "app": "hevy", "title": "Hevy · Session B", "minutes": 25, "venue": "home", "status": "planned", "note": "Open Hevy → \"Session B · Upper + hinge\". First two pairs is the short version, about 20 min. Pull-ups if the bar is up."},
+    {"date": "2026-12-02", "sport": "bike", "app": "none", "title": "First KICKR spin", "minutes": 30, "venue": "trainer", "status": "planned", "note": "If the KICKR is ready: 30 min, easy enough to talk, any app or none, just pedal. Record it so it lands in Strava. If it isn't ready, take the day off."},
+    {"date": "2026-12-03", "sport": "rest", "app": "none", "title": "Off", "minutes": 0, "venue": "home", "status": "planned", "note": "Holiday social in the evening."},
+    {"date": "2026-12-04", "sport": "rest", "app": "none", "title": "Off", "minutes": 0, "venue": "home", "status": "planned", "note": "Andersons arrive; rain. Off."},
+    {"date": "2026-12-05", "sport": "run", "app": "none", "title": "Easy run (optional)", "miles": 3, "minutes": 30, "venue": "outside", "status": "planned", "note": "Only if the family day allows. Mostly dry. A good escape for 30 minutes, nothing more."},
+    {"date": "2026-12-06", "sport": "rest", "app": "none", "title": "Off", "minutes": 0, "venue": "home", "status": "planned", "note": "Andersons in town."}
   ]
 }
