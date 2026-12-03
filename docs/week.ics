@@ -5,28 +5,28 @@ X-WR-CALNAME:Training
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
 UID:2026-11-30-run@training-hq
-DTSTAMP:20261201T053538Z
+DTSTAMP:20261203T170523Z
 DTSTART;VALUE=DATE:20261130
 SUMMARY:Easy run · 3 mi · outside
 DESCRIPTION:none Dry\, mid-30s. After lunch: hat\, gloves. Record with Strava.
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-01-strength@training-hq
-DTSTAMP:20261201T053538Z
+DTSTAMP:20261203T170523Z
 DTSTART;VALUE=DATE:20261201
 SUMMARY:Hevy · Session B · 25 min · home
 DESCRIPTION:Hevy Open Hevy → "Session B · Upper + hinge". First two pairs is the short version\, about 20 min. Pull-ups if the bar is up.
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-02-bike@training-hq
-DTSTAMP:20261201T053538Z
+DTSTAMP:20261203T170523Z
 DTSTART;VALUE=DATE:20261202
 SUMMARY:First KICKR spin · 30 min · trainer
 DESCRIPTION:none If the KICKR is ready: 30 min\, easy enough to talk\, any app or none\, just pedal. Record it so it lands in Strava. If it isn't ready\, take the day off.
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-05-run@training-hq
-DTSTAMP:20261201T053538Z
+DTSTAMP:20261203T170523Z
 DTSTART;VALUE=DATE:20261205
 SUMMARY:Easy run (optional) · 3 mi · outside
 DESCRIPTION:none Only if the family day allows. Mostly dry. A good escape for 30 minutes\, nothing more.
