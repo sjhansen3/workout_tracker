@@ -101,3 +101,10 @@
 - Thanksgiving week: Tue Session A done, short version (20 min: goblet 35, row 30, bench 35 all 3×10, glute bridge 15s). Mon and Fri runs skipped. 1 of 3.
 - Decision: hold, low bar, build on what's sticking (short lifting sessions). Week: easy 3 mi Mon, Session B Tue (short version OK, same weights, a month since last B), first easy 30-min KICKR spin Wed if it's ready (Steve said it should be), Thu off (holiday social hold 6–9pm), Fri off (Andersons arrive, rain), optional easy 3 mi Sat, Sun off. No weight changes; A's weights were clean at 35/30/35 but only one session in four weeks.
 - Phase 1 checkpoint (mid-December) is near: KICKR up, then an FTP test and the bike-app decision once riding is routine.
+
+## 2026-12-06 (Sunday review, automatic)
+- Sunday sync dispatched by hand again (gh api now; the GitHub MCP tools are retired). Strava: no new activities. Hevy: nothing in the last 8 days.
+- Week of 30 Nov: 0 of 4 (Andersons in town Fri–Mon; holiday social Thu). All planned sessions marked skipped.
+- Pattern since 9 Nov: 0, 2, 1, 0 sessions a week. The phase 1 sub-goal (10 straight weeks of 4+) is out of reach. Decision: ease off and reset the floor to 3 short sessions a week through December, short versions count; no progression until 3 weeks in a row hit the floor.
+- Week of 7 Dec: easy 3 mi Mon (dry, after lunch), short Session A Tue evening (after the 1pm massage), first KICKR spin Wed if it's set up, Thu–Sun off for Paul's visit (a walk or run with him counts).
+- Mid-December checkpoint (bike app, FTP) waits until the KICKR has been ridden.
