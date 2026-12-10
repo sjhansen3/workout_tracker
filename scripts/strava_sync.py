@@ -1,4 +1,4 @@
-"""Mark ledger rows done from Strava activities in the last 7 days.
+"""Mark ledger rows done from Strava activities in the last 7 days; log unplanned ones as their own done rows.
 
 Env: STRAVA_CLIENT_ID, STRAVA_CLIENT_SECRET, STRAVA_REFRESH_TOKEN.
 One-time setup: create an app at strava.com/settings/api, authorize with scope
@@ -42,19 +42,27 @@ def main():
     acts = activities(token())
     rows = list(csv.DictReader(open("data/ledger.csv")))
     week = json.load(open("data/week.json"))
-    hit = 0
+    hit = extra = 0
     for a in acts:
+        print(f'{a["date"]}  {a["sport"]:8} {a["minutes"]:>3} min  {a["name"]}')
+        tag = f'Strava: {a["name"]}'
+        if any(r["date"] == a["date"] and r["sport"] == a["sport"] and tag in r["note"] for r in rows):
+            continue  # already logged on an earlier sync
         for r in rows:
             if r["date"] == a["date"] and r["sport"] == a["sport"] and r["status"] in ("planned", "modified"):
-                r["status"] = "done"; r["minutes"] = str(a["minutes"]); r["note"] = (r["note"] + f' Strava: {a["name"]}').strip()
+                r["status"] = "done"; r["minutes"] = str(a["minutes"]); r["note"] = (r["note"] + f' {tag}').strip()
                 hit += 1; break
+        else:  # nothing planned for it: it still happened, so it goes in the ledger
+            rows.append({"date": a["date"], "sport": a["sport"], "app": "none", "title": a["name"], "minutes": str(a["minutes"]),
+                         "venue": "trainer" if a["sport"] == "bike" else "outside", "status": "done", "rpe": "", "note": f"unplanned {tag}"})
+            extra += 1
         for s in week["days"]:
             if s["date"] == a["date"] and s["sport"] == a["sport"] and s["status"] in ("planned", "modified"):
                 s["status"] = "done"; break
     with open("data/ledger.csv", "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=rows[0].keys(), lineterminator="\n"); w.writeheader(); w.writerows(rows)
     dump_week(week)
-    print(f"{len(acts)} activities, {hit} ledger rows marked done")
+    print(f"{len(acts)} activities, {hit} planned rows marked done, {extra} unplanned added")
 
 if __name__ == "__main__":
     main()
