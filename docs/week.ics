@@ -5,21 +5,21 @@ X-WR-CALNAME:Training
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
 UID:2026-12-07-run@training-hq
-DTSTAMP:20261210T171246Z
+DTSTAMP:20261210T171704Z
 DTSTART;VALUE=DATE:20261207
 SUMMARY:Easy run · 3 mi · outside
 DESCRIPTION:none Dry\, mid-30s. After lunch: hat and gloves. 30 minutes for you after a full house. Record with Strava.
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-08-strength@training-hq
-DTSTAMP:20261210T171246Z
+DTSTAMP:20261210T171704Z
 DTSTART;VALUE=DATE:20261208
 SUMMARY:Hevy · Session A (short) · 20 min · home
 DESCRIPTION:Hevy Evening\, after the massage. Open Hevy → "Session A · Full body"\; the first two pairs only. 20 minutes and done.
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-09-bike@training-hq
-DTSTAMP:20261210T171246Z
+DTSTAMP:20261210T171704Z
 DTSTART;VALUE=DATE:20261209
 SUMMARY:KICKR in Zwift · 30 min · trainer
 DESCRIPTION:none KICKR is live. Several Zwift rides this week.
