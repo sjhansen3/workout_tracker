@@ -108,3 +108,4 @@
 - Pattern since 9 Nov: 0, 2, 1, 0 sessions a week. The phase 1 sub-goal (10 straight weeks of 4+) is out of reach. Decision: ease off and reset the floor to 3 short sessions a week through December, short versions count; no progression until 3 weeks in a row hit the floor.
 - Week of 7 Dec: easy 3 mi Mon (dry, after lunch), short Session A Tue evening (after the 1pm massage), first KICKR spin Wed if it's set up, Thu–Sun off for Paul's visit (a walk or run with him counts).
 - Mid-December checkpoint (bike app, FTP) waits until the KICKR has been ridden.
+- 10 Dec: KICKR connected and working; Steve has done several Zwift rides. Bought a Garmin fenix 9 Pro Solar and an HR strap. The mid-December bike checkpoint is now live: proposed intervals.icu as the coach's calendar (API the coach can write to, syncs to the Garmin and Zwift), pending Steve's yes.

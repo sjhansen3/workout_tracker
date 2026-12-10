@@ -4,7 +4,7 @@
   "days": [
     {"date": "2026-12-07", "sport": "run", "app": "none", "title": "Easy run", "miles": 3, "minutes": 30, "venue": "outside", "status": "planned", "note": "Dry, mid-30s. After lunch: hat and gloves. 30 minutes for you after a full house. Record with Strava."},
     {"date": "2026-12-08", "sport": "strength", "app": "hevy", "title": "Hevy · Session A (short)", "minutes": 20, "venue": "home", "status": "planned", "note": "Evening, after the massage. Open Hevy → \"Session A · Full body\"; the first two pairs only. 20 minutes and done."},
-    {"date": "2026-12-09", "sport": "bike", "app": "none", "title": "First KICKR spin", "minutes": 30, "venue": "trainer", "status": "planned", "note": "If the KICKR is set up: 30 min easy, no app needed, just pedal and record it. If it isn't, take the day off."},
+    {"date": "2026-12-09", "sport": "bike", "app": "none", "title": "KICKR in Zwift", "minutes": 30, "venue": "trainer", "status": "done", "note": "KICKR is live. Several Zwift rides this week."},
     {"date": "2026-12-10", "sport": "rest", "app": "none", "title": "Off", "minutes": 0, "venue": "home", "status": "planned", "note": "Paul's in town."},
     {"date": "2026-12-11", "sport": "rest", "app": "none", "title": "Off", "minutes": 0, "venue": "home", "status": "planned", "note": "Paul's in town. A run or walk with him counts if you feel like it."},
     {"date": "2026-12-12", "sport": "rest", "app": "none", "title": "Off", "minutes": 0, "venue": "home", "status": "planned", "note": "Paul's in town. Dry and low 50s: a good day for a walk or easy run together if it fits."},
