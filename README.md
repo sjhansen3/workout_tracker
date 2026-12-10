@@ -11,7 +11,7 @@ The head coach decides *which days* and *what kind* of session. The apps decide 
 | Sport    | App         | Who picks the day | Who writes the workout | Result lands in |
 |----------|-------------|-------------------|------------------------|-----------------|
 | Run      | Watch (phase 1) | this repo     | this repo (easy, unstructured) | Strava |
-| Bike     | TrainerRoad | this repo         | TrainerRoad            | Strava          |
+| Bike     | Zwift (KICKR) | this repo       | this repo (on the card) | Strava         |
 | Strength | Hevy        | this repo         | this repo (via Hevy API) | Hevy API + Strava     |
 | Swim     | TBD (spring)| this repo         | TBD                    | Strava          |
 

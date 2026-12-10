@@ -109,3 +109,4 @@
 - Week of 7 Dec: easy 3 mi Mon (dry, after lunch), short Session A Tue evening (after the 1pm massage), first KICKR spin Wed if it's set up, Thu–Sun off for Paul's visit (a walk or run with him counts).
 - Mid-December checkpoint (bike app, FTP) waits until the KICKR has been ridden.
 - 10 Dec: KICKR connected and working; Steve has done several Zwift rides. Bought a Garmin fenix 9 Pro Solar and an HR strap. The mid-December bike checkpoint is now live: proposed intervals.icu as the coach's calendar (API the coach can write to, syncs to the Garmin and Zwift), pending Steve's yes.
+- Bike decision (mid-December checkpoint): no intervals.icu, no TrainerRoad. Rides in Zwift on the KICKR, scheduled on the week card; the coach reads results back from Strava and never writes into an app. Steve: "I feel like we can just schedule rides. I don't need you to write. Only read."
