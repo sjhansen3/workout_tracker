@@ -1,13 +1,13 @@
 {
-  "week_of": "2026-12-07",
+  "week_of": "2026-12-14",
   "phase": 1,
   "days": [
-    {"date": "2026-12-07", "sport": "run", "app": "none", "title": "Easy run", "miles": 3, "minutes": 30, "venue": "outside", "status": "done", "note": "Dry, mid-30s. After lunch: hat and gloves. 30 minutes for you after a full house. Record with Strava."},
-    {"date": "2026-12-08", "sport": "strength", "app": "hevy", "title": "Hevy · Session A (short)", "minutes": 20, "venue": "home", "status": "planned", "note": "Evening, after the massage. Open Hevy → \"Session A · Full body\"; the first two pairs only. 20 minutes and done."},
-    {"date": "2026-12-09", "sport": "bike", "app": "none", "title": "KICKR in Zwift", "minutes": 30, "venue": "trainer", "status": "done", "note": "KICKR is live. Several Zwift rides this week."},
-    {"date": "2026-12-10", "sport": "rest", "app": "none", "title": "Off", "minutes": 0, "venue": "home", "status": "planned", "note": "Paul's in town."},
-    {"date": "2026-12-11", "sport": "rest", "app": "none", "title": "Off", "minutes": 0, "venue": "home", "status": "planned", "note": "Paul's in town. A run or walk with him counts if you feel like it."},
-    {"date": "2026-12-12", "sport": "run", "app": "none", "title": "Run, 6 mi", "miles": 6, "minutes": 60, "venue": "outside", "status": "done", "note": "Steve's word; not in his Strava yet."},
-    {"date": "2026-12-13", "sport": "rest", "app": "none", "title": "Off", "minutes": 0, "venue": "home", "status": "planned", "note": ""}
+    {"date": "2026-12-14", "sport": "run", "app": "none", "title": "Easy run", "miles": 4, "minutes": 40, "venue": "outside", "status": "planned", "note": "Dry, mid-30s. After lunch. Record on the fenix."},
+    {"date": "2026-12-15", "sport": "strength", "app": "hevy", "title": "Hevy · Session A", "minutes": 30, "venue": "home", "status": "planned", "note": "Evening, after the 6pm family call. Open Hevy → \"Session A · Full body\". Three pairs if you've got it, two if not."},
+    {"date": "2026-12-16", "sport": "bike", "app": "none", "title": "Zwift, easy", "minutes": 45, "venue": "trainer", "status": "planned", "note": "Any flat route, easy enough to talk. HR strap on. Zwift uploads to Strava."},
+    {"date": "2026-12-17", "sport": "strength", "app": "hevy", "title": "Hevy · Session B", "minutes": 30, "venue": "home", "status": "planned", "note": "Snow day, so indoors anyway. Band pull-ups again: try 3×7."},
+    {"date": "2026-12-18", "sport": "rest", "app": "none", "title": "Off", "minutes": 0, "venue": "home", "status": "planned", "note": ""},
+    {"date": "2026-12-19", "sport": "run", "app": "none", "title": "Easy run, or Zwift if the paths are icy", "miles": 5, "minutes": 50, "venue": "outside", "status": "planned", "note": "Cold and dry but snow on the ground from Thursday. Clear paths: easy 5 mi. Icy: 50 min easy in Zwift instead. Optional; weekends are a bonus."},
+    {"date": "2026-12-20", "sport": "rest", "app": "none", "title": "Off", "minutes": 0, "venue": "home", "status": "planned", "note": "Sauna if you can."}
   ]
 }

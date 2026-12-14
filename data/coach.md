@@ -1,9 +1,7 @@
-Last week was the Andersons, and the plan lost to family. That's the right result. Nothing to make up.
+Best week since October. A 75-minute run Monday, your first Zwift rides on the KICKR, Session B on Thursday with your first band pull-ups (3×6), a 6-miler Saturday and another run Sunday. Five sessions, with Paul in town. That's the floor cleared with room to spare.
 
-Honest look back: since the SF trip, most weeks have had one or two sessions, not four. The plan was written for a calmer life than December has given you, so I'm shrinking it to fit rather than asking you to stretch.
+**And the plumbing works now:** Sunday's run came straight through from the fenix to Strava, so I'll see your runs without you telling me. Zwift still needs its Strava link (Zwift Companion → Settings → Connections) so I can see the rides.
 
-**This week, three small things:** an easy 3 mi Monday after lunch, a 20-minute short Session A Tuesday evening, and your first KICKR spin Wednesday if it's set up. Thursday to Sunday is Paul's visit, so it's off. A walk or easy run with him counts if it happens.
+**This week, four sessions:** easy 4 mi Monday, Session A Tuesday evening, an easy 45 in Zwift Wednesday, Session B Thursday (snow day, so indoors suits it), off Friday, and an optional easy 5 Saturday, or Zwift if the paths are icy.
 
-**The new floor for the rest of the year:** three sessions a week, and short counts. Two of them can be 20-minute lifts. Anything beyond that is a bonus, not the plan.
-
-**Coming up:** mid-December is the phase 1 checkpoint. Once the KICKR is riding, we'll pick how the bike block runs in January.
+**Coming up:** phase 1 ends 31 December. After Christmas I'll set up the January bike block, starting with a short ramp test in Zwift to get your FTP.

@@ -110,3 +110,9 @@
 - Mid-December checkpoint (bike app, FTP) waits until the KICKR has been ridden.
 - 10 Dec: KICKR connected and working; Steve has done several Zwift rides. Bought a Garmin fenix 9 Pro Solar and an HR strap. The mid-December bike checkpoint is now live: proposed intervals.icu as the coach's calendar (API the coach can write to, syncs to the Garmin and Zwift), pending Steve's yes.
 - Bike decision (mid-December checkpoint): no intervals.icu, no TrainerRoad. Rides in Zwift on the KICKR, scheduled on the week card; the coach reads results back from Strava and never writes into an app. Steve: "I feel like we can just schedule rides. I don't need you to write. Only read."
+
+## 2026-12-13 (Sunday review, automatic)
+- Sync dispatched by hand (scheduled run still unreliable). Strava: Mon 7 Dec run 75 min, Sun 13 Dec run 36 min (unplanned, added by the new sync). Garmin → Strava is now live. Hevy: Thu 10 Dec Session B short (incline 30 3×10, band pull-ups 3×6, first pull-ups). Steve reported several Zwift rides (Wed) and a 6 mi run Sat 12 Dec; neither is in Strava (Zwift not linked yet). Note: the Sun 36-min run may be the same run Steve called Saturday's 6 mi; logged both, flagged here.
+- Week: about 5 sessions with Paul visiting. First week at or above the 3-session floor (1 of 3 needed before progressing).
+- Decision: stay the course, one notch more structure. Four sessions: easy 4 mi Mon, Session A Tue evening, Zwift easy 45 Wed, Session B Thu (snow, indoors), optional easy 5 mi Sat (Zwift if icy). Weights unchanged; band pull-ups 3×7. No Hevy push needed (A and B already hold the right weights).
+- Phase 1 ends 31 Dec; Zwift ramp test for FTP planned after Christmas to start the January bike block.

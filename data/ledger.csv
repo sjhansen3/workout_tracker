@@ -99,3 +99,12 @@ date,sport,app,title,minutes,venue,status,rpe,note
 2026-12-09,bike,none,KICKR in Zwift,30,trainer,done,,KICKR live; several Zwift rides this week (Steve); Strava will fill in the details
 2026-12-12,run,none,Run 6 mi,60,outside,done,,Steve reported it; not in his Strava feed (shared a Strava link that doesn't show up via the API)
 2026-12-13,run,none,Afternoon Run,36,outside,done,,unplanned Strava: Afternoon Run
+2026-12-08,strength,hevy,Hevy · Session A (short),20,home,skipped,,nothing in Hevy that day
+2026-12-10,strength,hevy,Hevy · Session B (short),20,home,done,,"unplanned day (Paul in town); incline 30 3×10, band pull-ups 3×6: first pull-ups"
+2026-12-14,run,none,Easy run,40,outside,planned,,
+2026-12-15,strength,hevy,Hevy · Session A,30,home,planned,,
+2026-12-16,bike,none,Zwift, easy,45,trainer,planned,,
+2026-12-17,strength,hevy,Hevy · Session B,30,home,planned,,
+2026-12-18,rest,none,Off,0,home,planned,,
+2026-12-19,run,none,Easy run, or Zwift if the paths are icy,50,outside,planned,,
+2026-12-20,rest,none,Off,0,home,planned,,
