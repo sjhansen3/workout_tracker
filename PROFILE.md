@@ -42,7 +42,8 @@ Edited through coaching conversations only. Every line here is something Steve s
 - Watch: Garmin fenix 9 Pro Solar plus a chest heart-rate strap (bought early Dec). Runs, rides and later swims record on the watch; Garmin Connect syncs to Strava. Runna dropped 26 Oct: it owns its own calendar and can't be scheduled. Revisit a structured run app in May.
 - Home gym: adjustable bench (flat and incline, "one of those multi bench dealios"), two Bowflex SelectTech 552 dumbbells (5–52.5 lb each, 2.5 lb steps), a pair of light neoprene dumbbells (5 and ~8 lb), a big stability ball. No barbell, no rack. Wall-mounted pull-up bar (57" wide) ordered 27 Oct, arrives Fri 30 Oct, Steve mounts it on 2x4s. Loop resistance bands bought 27 Oct: assisted pull-ups, and "TRX-style" rows hung from the bar, which Steve loves. Happy to buy more.
 - Strength: Hevy (switched 27 Oct, from Fitbod). Needs Pro for the API. Steve wants the app to show the sets and run the rest timer; the coach writes the weights and volume.
-- Bike: Wahoo KICKR (older generation, direct drive, ERG mode). Set up and working by 10 Dec; Steve has done several rides on it in Zwift. Not set up yet (26 Oct). Generation, cassette speed and axle compatibility not yet confirmed. TrainerRoad planned once it's live.
+- Bike: Wahoo KICKR (older generation, direct drive, ERG mode). Set up and working by 10 Dec; rides in Zwift.
+- FTP ≈ 192 W (Zwift ramp test, 14 Dec 2026: best 1-min 256 W, max HR 176). About 2.35 W/kg at 180 lb. Zone 2 rides ≈ 105–145 W. Not set up yet (26 Oct). Generation, cassette speed and axle compatibility not yet confirmed. TrainerRoad planned once it's live.
 - Everything syncs to Strava.
 
 ## Strength, how he relates to it

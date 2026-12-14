@@ -4,4 +4,6 @@ Best week since October. A 75-minute run Monday, your first Zwift rides on the K
 
 **This week, four sessions:** easy 4 mi Monday, Session A Tuesday evening, an easy 45 in Zwift Wednesday, Session B Thursday (snow day, so indoors suits it), off Friday, and an optional easy 5 Saturday, or Zwift if the paths are icy.
 
-**Coming up:** phase 1 ends 31 December. After Christmas I'll set up the January bike block, starting with a short ramp test in Zwift to get your FTP.
+**Your FTP is about 192 W** (Monday's ramp test). Easy Zwift rides now have a number: hold roughly 105–145 W and you're in zone 2.
+
+**Coming up:** phase 1 ends 31 December, and the January bike block gets built from that 192.
