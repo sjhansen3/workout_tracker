@@ -54,7 +54,7 @@ def main():
                 hit += 1; break
         else:  # nothing planned for it: it still happened, so it goes in the ledger
             rows.append({"date": a["date"], "sport": a["sport"], "app": "none", "title": a["name"], "minutes": str(a["minutes"]),
-                         "venue": "trainer" if a["sport"] == "bike" else "outside", "status": "done", "rpe": "", "note": f"unplanned {tag}"})
+                         "venue": {"bike": "trainer", "strength": "home"}.get(a["sport"], "outside"), "status": "done", "rpe": "", "note": f"unplanned {tag}"})
             extra += 1
         for s in week["days"]:
             if s["date"] == a["date"] and s["sport"] == a["sport"] and s["status"] in ("planned", "modified"):
