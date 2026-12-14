@@ -103,10 +103,10 @@ date,sport,app,title,minutes,venue,status,rpe,note
 2026-12-10,strength,hevy,Hevy · Session B (short),20,home,done,,"unplanned day (Paul in town); incline 30 3×10, band pull-ups 3×6: first pull-ups"
 2026-12-14,run,none,Easy run,40,outside,planned,,
 2026-12-15,strength,hevy,Hevy · Session A,30,home,planned,,
-2026-12-16,bike,none,Zwift, easy,45,trainer,planned,,
+2026-12-16,bike,none,"Zwift, easy",45,trainer,planned,,
 2026-12-17,strength,hevy,Hevy · Session B,30,home,planned,,
 2026-12-18,rest,none,Off,0,home,planned,,
-2026-12-19,run,none,Easy run, or Zwift if the paths are icy,50,outside,planned,,
+2026-12-19,run,none,"Easy run, or Zwift if the paths are icy",50,outside,planned,,
 2026-12-20,rest,none,Off,0,home,planned,,
 2026-12-14,run,none,Easy run,40,outside,modified,,swapped for a Zwift ramp test + upper body (Steve asked)
 2026-12-14,bike,none,Zwift ramp test + upper body,60,trainer,planned,,FTP test
