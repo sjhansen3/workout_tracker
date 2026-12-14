@@ -4,36 +4,36 @@ PRODID:-//Training HQ//EN
 X-WR-CALNAME:Training
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:2026-12-14-run@training-hq
-DTSTAMP:20261214T052856Z
+UID:2026-12-14-bike@training-hq
+DTSTAMP:20261214T145051Z
 DTSTART;VALUE=DATE:20261214
-SUMMARY:Easy run · 4 mi · treadmill
-DESCRIPTION:none Dry\, mid-30s. After lunch. Record on the fenix. Venue set to treadmill by weather on 2026-12-13.
+SUMMARY:Zwift ramp test + upper body · 60 min · trainer
+DESCRIPTION:none Zwift → Workouts → FTP Tests → Ramp Test\, ERG on\, HR strap paired. Then Hevy → "Upper body" (about 25 min). Steve's call\; the Monday run moves to Saturday.
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-15-strength@training-hq
-DTSTAMP:20261214T052856Z
+DTSTAMP:20261214T145051Z
 DTSTART;VALUE=DATE:20261215
 SUMMARY:Hevy · Session A · 30 min · home
 DESCRIPTION:Hevy Evening\, after the 6pm family call. Open Hevy → "Session A · Full body". Three pairs if you've got it\, two if not.
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-16-bike@training-hq
-DTSTAMP:20261214T052856Z
+DTSTAMP:20261214T145051Z
 DTSTART;VALUE=DATE:20261216
 SUMMARY:Zwift\, easy · 45 min · trainer
 DESCRIPTION:none Any flat route\, easy enough to talk. HR strap on. Zwift uploads to Strava.
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-strength@training-hq
-DTSTAMP:20261214T052856Z
+DTSTAMP:20261214T145051Z
 DTSTART;VALUE=DATE:20261217
 SUMMARY:Hevy · Session B · 30 min · home
 DESCRIPTION:Hevy Snow day\, so indoors anyway. Band pull-ups again: try 3×7.
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-run@training-hq
-DTSTAMP:20261214T052856Z
+DTSTAMP:20261214T145051Z
 DTSTART;VALUE=DATE:20261219
 SUMMARY:Easy run\, or Zwift if the paths are icy · 5 mi · outside
 DESCRIPTION:none Cold and dry but snow on the ground from Thursday. Clear paths: easy 5 mi. Icy: 50 min easy in Zwift instead. Optional\; weekends are a bonus.

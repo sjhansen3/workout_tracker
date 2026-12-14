@@ -1,0 +1,13 @@
+{
+  "title": "Upper body",
+  "rir": 2,
+  "notes": "Upper only, for days with a ride or run already in the legs. Two pulls for every push. Every set ends with 2 reps left in the tank. Three pairs: A1 then A2, rest, repeat.",
+  "exercises": [
+    {"name": "Incline Bench Press (Dumbbell)", "sets": "3x10", "lb": 30, "rest": 60, "superset": 0, "note": "A1. Bench at about 30°. Elbows about 45° from your sides."},
+    {"name": "Bent Over Row (Band)", "sets": "3x12", "rest": 60, "superset": 0, "note": "A2. Stand on the band, hinge, pull to your hips. Back flat."},
+    {"name": "Lat Pulldown (Band)", "sets": "3x12", "rest": 60, "superset": 1, "note": "B1. Band anchored high (door anchor at the top of the door), kneel and pull elbows down to your ribs. Stands in for pull-ups until the bar's up."},
+    {"name": "Shoulder Press (Dumbbell)", "sets": "3x10", "lb": 20, "rest": 60, "superset": 1, "note": "B2. Seated, bench upright, palms facing each other."},
+    {"name": "Band Pullaparts", "sets": "3x15", "rest": 45, "superset": 2, "note": "C1. Arms straight, squeeze shoulder blades."},
+    {"name": "Lateral Raise (Dumbbell)", "sets": "3x12", "lb": 5, "rest": 45, "superset": 2, "note": "C2. Light. Lead with the elbows, stop at shoulder height."}
+  ]
+}
