@@ -2,7 +2,7 @@
   "week_of": "2026-12-14",
   "phase": 1,
   "days": [
-    {"date": "2026-12-14", "sport": "run", "app": "none", "title": "Easy run", "miles": 4, "minutes": 40, "venue": "outside", "status": "planned", "note": "Dry, mid-30s. After lunch. Record on the fenix."},
+    {"date": "2026-12-14", "sport": "run", "app": "none", "title": "Easy run", "miles": 4, "minutes": 40, "venue": "treadmill", "status": "planned", "note": "Dry, mid-30s. After lunch. Record on the fenix. Venue set to treadmill by weather on 2026-12-13."},
     {"date": "2026-12-15", "sport": "strength", "app": "hevy", "title": "Hevy · Session A", "minutes": 30, "venue": "home", "status": "planned", "note": "Evening, after the 6pm family call. Open Hevy → \"Session A · Full body\". Three pairs if you've got it, two if not."},
     {"date": "2026-12-16", "sport": "bike", "app": "none", "title": "Zwift, easy", "minutes": 45, "venue": "trainer", "status": "planned", "note": "Any flat route, easy enough to talk. HR strap on. Zwift uploads to Strava."},
     {"date": "2026-12-17", "sport": "strength", "app": "hevy", "title": "Hevy · Session B", "minutes": 30, "venue": "home", "status": "planned", "note": "Snow day, so indoors anyway. Band pull-ups again: try 3×7."},
