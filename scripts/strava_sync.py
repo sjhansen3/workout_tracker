@@ -26,15 +26,39 @@ def token():
     return j["access_token"]
 
 def activities(tok, days=7):
+    """Recent activities. Rides with a power meter also get average/max watts and the best 1-minute power."""
     after = int(time.time()) - days * 86400
     r = requests.get("https://www.strava.com/api/v3/athlete/activities",
                      headers={"Authorization": f"Bearer {tok}"}, params={"after": after, "per_page": 50}, timeout=20)
     r.raise_for_status()
     out = []
     for a in r.json():
-        out.append({"date": a["start_date_local"][:10], "sport": SPORT_MAP.get(a.get("sport_type") or a.get("type")),
-                    "minutes": round(a["moving_time"] / 60), "name": a["name"]})
+        sport = SPORT_MAP.get(a.get("sport_type") or a.get("type"))
+        detail = ""
+        if sport == "bike" and a.get("device_watts"):
+            detail = f'  avg {a.get("average_watts", 0):.0f} W, max {a.get("max_watts", 0)} W'
+            best = best_minute(tok, a["id"])
+            if best:  # a ramp test's FTP estimate is 75% of the best 1-minute power
+                detail += f", best 1-min {best:.0f} W (ramp-test FTP ≈ {0.75 * best:.0f} W)"
+        if a.get("average_heartrate"):
+            detail += f'  HR avg {a["average_heartrate"]:.0f} max {a.get("max_heartrate", 0):.0f}'
+        out.append({"date": a["start_date_local"][:10], "sport": sport,
+                    "minutes": round(a["moving_time"] / 60), "name": a["name"], "detail": detail})
     return [a for a in out if a["sport"]]
+
+def best_minute(tok, activity_id):
+    """Highest 60-second average power from the activity's watts stream (1 Hz on Zwift)."""
+    r = requests.get(f"https://www.strava.com/api/v3/activities/{activity_id}/streams",
+                     headers={"Authorization": f"Bearer {tok}"}, params={"keys": "watts,time", "key_by_type": "true"}, timeout=20)
+    if r.status_code != 200:
+        return None
+    w = (r.json().get("watts") or {}).get("data") or []
+    if len(w) < 60:
+        return None
+    run = sum(w[:60]); best = run
+    for i in range(60, len(w)):
+        run += w[i] - w[i - 60]; best = max(best, run)
+    return best / 60
 
 def main():
     if not all(os.environ.get(k) for k in ("STRAVA_CLIENT_ID", "STRAVA_CLIENT_SECRET", "STRAVA_REFRESH_TOKEN")):
@@ -44,7 +68,7 @@ def main():
     week = json.load(open("data/week.json"))
     hit = extra = 0
     for a in acts:
-        print(f'{a["date"]}  {a["sport"]:8} {a["minutes"]:>3} min  {a["name"]}')
+        print(f'{a["date"]}  {a["sport"]:8} {a["minutes"]:>3} min  {a["name"]}{a["detail"]}')
         tag = f'Strava: {a["name"]}'
         if any(r["date"] == a["date"] and r["sport"] == a["sport"] and tag in r["note"] for r in rows):
             continue  # already logged on an earlier sync
