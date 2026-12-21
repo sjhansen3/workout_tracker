@@ -102,16 +102,23 @@ date,sport,app,title,minutes,venue,status,rpe,note
 2026-12-08,strength,hevy,Hevy · Session A (short),20,home,skipped,,nothing in Hevy that day
 2026-12-10,strength,hevy,Hevy · Session B (short),20,home,done,,"unplanned day (Paul in town); incline 30 3×10, band pull-ups 3×6: first pull-ups"
 2026-12-14,run,none,Easy run,40,outside,planned,,
-2026-12-15,strength,hevy,Hevy · Session A,30,home,planned,,
+2026-12-15,strength,hevy,Hevy · Session A,30,home,skipped,,rode in Zwift instead
 2026-12-16,bike,none,"Zwift, easy",20,trainer,done,,Strava: Zwift - At/Overs
-2026-12-17,strength,hevy,Hevy · Session B,30,home,planned,,
+2026-12-17,strength,hevy,Hevy · Session B,30,home,skipped,,rode in Zwift instead
 2026-12-18,rest,none,Off,0,home,planned,,
-2026-12-19,run,none,"Easy run, or Zwift if the paths are icy",50,outside,planned,,
+2026-12-19,run,none,"Easy run, or Zwift if the paths are icy",50,outside,skipped,,"rode in Zwift instead (Endurance Ascent, 45 min)"
 2026-12-20,rest,none,Off,0,home,planned,,
 2026-12-14,run,none,Easy run,40,outside,modified,,swapped for a Zwift ramp test + upper body (Steve asked)
 2026-12-14,bike,none,Zwift ramp test + upper body,25,trainer,done,,FTP test Strava: Zwift - FTP Ramp Test
-2026-12-14,strength,none,Upper body,20,outside,done,,unplanned Strava: Upper body
+2026-12-14,strength,none,Upper body,20,home,done,,unplanned Strava: Upper body
 2026-12-15,bike,none,Zwift - 4min Threshold Pulls,64,trainer,done,,unplanned Strava: Zwift - 4min Threshold Pulls
 2026-12-17,bike,none,Zwift - 8/6/4min Threshold,60,trainer,done,,unplanned Strava: Zwift - 8/6/4min Threshold
 2026-12-19,bike,none,Zwift - 05. Endurance Ascent,45,trainer,done,,unplanned Strava: Zwift - 05. Endurance Ascent
 2026-12-20,bike,none,Zwift - Knife-edge,20,trainer,done,,unplanned Strava: Zwift - Knife-edge
+2026-12-21,run,none,Easy run,40,outside,planned,,
+2026-12-22,bike,none,"Zwift workout, your pick",60,trainer,planned,,
+2026-12-23,strength,hevy,Hevy · Session A,30,home,planned,,
+2026-12-24,bike,none,"Zwift, easy (optional)",45,trainer,planned,,
+2026-12-25,rest,none,Christmas,0,home,planned,,
+2026-12-26,bike,none,"Zwift workout, your pick (optional)",60,trainer,planned,,
+2026-12-27,strength,hevy,Hevy · Upper body (optional),25,home,planned,,

@@ -38,8 +38,10 @@ def activities(tok, days=7):
         if sport == "bike" and a.get("device_watts"):
             detail = f'  avg {a.get("average_watts", 0):.0f} W, max {a.get("max_watts", 0)} W'
             best = best_minute(tok, a["id"])
-            if best:  # a ramp test's FTP estimate is 75% of the best 1-minute power
-                detail += f", best 1-min {best:.0f} W (ramp-test FTP ≈ {0.75 * best:.0f} W)"
+            if best:
+                detail += f", best 1-min {best:.0f} W"
+                if "ramp" in a["name"].lower():  # only a ramp test's best minute says anything about FTP (75% of it)
+                    detail += f" (ramp-test FTP ≈ {0.75 * best:.0f} W)"
         if a.get("average_heartrate"):
             detail += f'  HR avg {a["average_heartrate"]:.0f} max {a.get("max_heartrate", 0):.0f}'
         out.append({"date": a["start_date_local"][:10], "sport": sport,

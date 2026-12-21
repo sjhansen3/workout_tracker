@@ -118,3 +118,10 @@
 - Phase 1 ends 31 Dec; Zwift ramp test for FTP planned after Christmas to start the January bike block.
 - Mon 14 Dec: Steve asked for a threshold test and an upper body workout today. Zwift ramp test (FTP) on the KICKR, then a new standing Hevy routine "Upper body" (incline press + band row, band lat pulldown + shoulder press, pull-aparts + lateral raise; two pulls per push; pull-up bar still not up). Monday's easy run moves to Saturday. Phase 1 had no intensity; a ramp test is a short, one-off exception Steve chose, and it sets the January bike block. Also: some activities aren't syncing; debugging with Steve.
 - Ramp test 14 Dec (Zwift, KICKR): best 1-min power 256 W, so FTP ≈ 192 W (75% rule, the same one Zwift uses); max HR 176. Zone 2 ≈ 105–145 W. The sync now reads ride power and HR from Strava, so the coach can see these numbers directly.
+
+## 2026-12-20 (Sunday review, automatic)
+- Sync dispatched by hand. Strava: Mon ramp test (FTP ≈ 192 W) + Upper body (Hevy: incline 30, band row 15, press 20, raises 5, pull-aparts); Tue Zwift 4min Threshold Pulls 64 min; Wed At/Overs 20 min; Thu 8/6/4 Threshold 60 min; Sat Endurance Ascent 45 min; Sun Knife-edge 20 min. About 4.5 h of riding, 7 sessions. Sessions A/B and the Sat run skipped (rode instead).
+- Concern: 4 hard interval rides in 6 days, in a phase planned with no intensity. Steve is clearly motivated by Zwift workouts; don't take that away. Decision: progress volume, cap intensity. Rule from here: at most 2 hard rides a week, other rides easy at 105–145 W (zone 2 on FTP 192). Keep 1–2 lifts and 1 run a week.
+- Christmas week: Mon easy run 4 mi (dry); Tue Zwift workout of choice, hard OK (rain); Wed Session A; Thu Christmas Eve easy spin optional; Fri Christmas off; Sat second hard ride optional; Sun Upper body optional.
+- Fixed the sync: the "ramp-test FTP" estimate now prints only for ramp tests (it was printing for every ride, which was meaningless).
+- Phase 2 (bike block) starts 1 Jan; it's half-started already.

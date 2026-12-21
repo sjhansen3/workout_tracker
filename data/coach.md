@@ -1,9 +1,9 @@
-Best week since October. A 75-minute run Monday, your first Zwift rides on the KICKR, Session B on Thursday with your first band pull-ups (3×6), a 6-miler Saturday and another run Sunday. Five sessions, with Paul in town. That's the floor cleared with room to spare.
+You found the bike. Six Zwift rides last week: the ramp test, then Threshold Pulls, At/Overs, 8/6/4 Threshold, Endurance Ascent and Knife-edge, about four and a half hours. Plus the Upper body session on Monday. That's more training in one week than any week since October. Love it.
 
-**And the plumbing works now:** Sunday's run came straight through from the fenix to Strava, so I'll see your runs without you telling me. Zwift still needs its Strava link (Zwift Companion → Settings → Connections) so I can see the rides.
+**One coaching note:** four of those six were hard workouts. That's a lot of intensity for the first week back on a bike, and it's the fastest way to go flat or get hurt in January. The rule from here: **two hard rides a week, the rest easy** (105–145 W, where you could talk). Easy rides are what build the engine; the hard ones only sharpen it.
 
-**This week, four sessions:** easy 4 mi Monday, Session A Tuesday evening, an easy 45 in Zwift Wednesday, Session B Thursday (snow day, so indoors suits it), off Friday, and an optional easy 5 Saturday, or Zwift if the paths are icy.
+**Lifting and running slipped** while you rode: no Session A or B, no run. They protect the back and keep running legs for the race, so each gets a spot this week.
 
-**Your FTP is about 192 W** (Monday's ramp test). Easy Zwift rides now have a number: hold roughly 105–145 W and you're in zone 2.
+**Christmas week:** easy 4 mi Monday (dry), a Zwift workout of your choice Tuesday (rain, hard is fine), Session A Wednesday, an optional easy spin Christmas Eve, Christmas off, an optional second hard ride Saturday, and optional Upper body Sunday.
 
-**Coming up:** phase 1 ends 31 December, and the January bike block gets built from that 192.
+**January:** the bike block starts properly, built on your FTP (about 192 W).
