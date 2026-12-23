@@ -5,42 +5,42 @@ X-WR-CALNAME:Training
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
 UID:2026-12-21-run@training-hq
-DTSTAMP:20261222T204313Z
+DTSTAMP:20261223T202854Z
 DTSTART;VALUE=DATE:20261221
 SUMMARY:Easy run · 4 mi · outside
 DESCRIPTION:none Dry\, 30s to low 40s. After lunch. 4 mi\, conversational. Record on the fenix.
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-bike@training-hq
-DTSTAMP:20261222T204313Z
+DTSTAMP:20261223T202854Z
 DTSTART;VALUE=DATE:20261222
 SUMMARY:Zwift workout\, your pick · 60 min · trainer
 DESCRIPTION:none Rain\, so indoors. Pick any Zwift workout\, threshold is fine. This is one of the week's two hard rides.
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-strength@training-hq
-DTSTAMP:20261222T204313Z
+DTSTAMP:20261223T202854Z
 DTSTART;VALUE=DATE:20261223
 SUMMARY:Hevy · Session A · 30 min · home
 DESCRIPTION:Hevy Open Hevy → "Session A · Full body". Legs are welcome back.
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-24-bike@training-hq
-DTSTAMP:20261222T204313Z
+DTSTAMP:20261223T202854Z
 DTSTART;VALUE=DATE:20261224
 SUMMARY:Zwift\, easy (optional) · 45 min · trainer
 DESCRIPTION:none Christmas Eve. Only if you want it: a flat route at 105–145 W.
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-bike@training-hq
-DTSTAMP:20261222T204313Z
+DTSTAMP:20261223T202854Z
 DTSTART;VALUE=DATE:20261226
 SUMMARY:Zwift workout\, your pick (optional) · 60 min · trainer
 DESCRIPTION:none The week's second hard ride\, if the day allows. Otherwise an easy walk with the kids.
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-strength@training-hq
-DTSTAMP:20261222T204313Z
+DTSTAMP:20261223T202854Z
 DTSTART;VALUE=DATE:20261227
 SUMMARY:Hevy · Upper body (optional) · 25 min · home
 DESCRIPTION:Hevy Short and optional: Hevy → "Upper body".
