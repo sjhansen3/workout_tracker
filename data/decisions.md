@@ -125,3 +125,4 @@
 - Christmas week: Mon easy run 4 mi (dry); Tue Zwift workout of choice, hard OK (rain); Wed Session A; Thu Christmas Eve easy spin optional; Fri Christmas off; Sat second hard ride optional; Sun Upper body optional.
 - Fixed the sync: the "ramp-test FTP" estimate now prints only for ramp tests (it was printing for every ride, which was meaningless).
 - Phase 2 (bike block) starts 1 Jan; it's half-started already.
+- 26 Dec: weight tracking starts at 191.6 lb (up from 180 reported in October). Steve: "I wanna do this in a statistically relevant and healthy way." Daily weigh-ins under the same conditions, judged only by a smoothed trend (EWMA α=0.1) and a 14-day weekly rate. Target 0.5–1 lb/week; goal revised from 170 by April (too fast from 191.6) to about 180 by April, 175 by race season.

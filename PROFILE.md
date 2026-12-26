@@ -17,7 +17,9 @@ Edited through coaching conversations only. Every line here is something Steve s
 
 ## Body
 - 180 lb, 5' 11" (27 Oct 2026). Wants to lose weight, but "managing life feeling, stress and building strength to prevent injury is key."
-- Goal: ~170 lb by the start of April (phase 3), through consistency, not dieting. No calorie counting; it's the over-tracking he said backfires. Weigh in no more than once a week.
+- 26 Dec 2026: 191.6 lb. Steve now wants to track weight "in a statistically relevant and healthy way" (this replaces the old once-a-week-at-most rule; his call).
+- Method: weigh daily, same conditions (on waking, after the bathroom, before food or drink, same scale, same clothes or none), log the number, look only at the trend (data/weight.csv, scripts/weight.py: 10% exponential smoothing, weekly rate from the last 14 days once there are 7 weigh-ins). Never react to a single day.
+- Target rate: 0.5–1 lb/week, never faster than 1% of body weight a week while training volume is climbing. Revised goal: about 180 by the start of April, 175 by race season. No calorie counting; levers are a protein breakfast and the second helping at dinner.
 
 ## History and red flags
 - No surgeries. Left shoulder: past overuse, better now, "especially with the lifting, that helps." Keep pressing and pulling balanced; rows and face pulls stay in every week.
