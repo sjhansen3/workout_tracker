@@ -25,6 +25,9 @@ Edited through coaching conversations only. Every line here is something Steve s
 - No surgeries. Left shoulder: past overuse, better now, "especially with the lifting, that helps." Keep pressing and pulling balanced; rows and face pulls stay in every week.
 - Clenches teeth at night; works "a fuck ton" in front of a computer. Classic desk posture: tight chest and hip flexors, weak upper back. Programme leans pull over push, adds thoracic and hip-flexor mobility.
 
+## Health care
+- Primary care at One Medical; can request specific tests. His old doctor ordered few blood tests. Leaning toward Function Health for a broad panel; wants to stay "within the reason of doctors and real science", no health-maxing.
+
 ## Food
 - Breakfast 28 Oct: cereal, almond milk, banana, a scoop of Greek yogurt. Good start; protein light. Nudge: more yogurt or add eggs, aim ~25–30 g protein.
 - Eats fairly healthy. Weak breakfast; the struggle is at night: too much at dinner and extra helpings.
