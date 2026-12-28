@@ -2,12 +2,12 @@
   "week_of": "2026-12-21",
   "phase": 1,
   "days": [
-    {"date": "2026-12-21", "sport": "run", "app": "none", "title": "Easy run", "miles": 4, "minutes": 40, "venue": "outside", "status": "planned", "note": "Dry, 30s to low 40s. After lunch. 4 mi, conversational. Record on the fenix."},
+    {"date": "2026-12-21", "sport": "run", "app": "none", "title": "Easy run", "miles": 4, "minutes": 40, "venue": "outside", "status": "done", "note": "Dry, 30s to low 40s. After lunch. 4 mi, conversational. Record on the fenix."},
     {"date": "2026-12-22", "sport": "bike", "app": "none", "title": "Zwift workout, your pick", "minutes": 60, "venue": "trainer", "status": "planned", "note": "Rain, so indoors. Pick any Zwift workout, threshold is fine. This is one of the week's two hard rides."},
     {"date": "2026-12-23", "sport": "strength", "app": "hevy", "title": "Hevy · Session A", "minutes": 30, "venue": "home", "status": "planned", "note": "Open Hevy → \"Session A · Full body\". Legs are welcome back."},
-    {"date": "2026-12-24", "sport": "bike", "app": "none", "title": "Zwift, easy (optional)", "minutes": 45, "venue": "trainer", "status": "planned", "note": "Christmas Eve. Only if you want it: a flat route at 105–145 W."},
+    {"date": "2026-12-24", "sport": "bike", "app": "none", "title": "Zwift, easy (optional)", "minutes": 45, "venue": "trainer", "status": "done", "note": "Christmas Eve. Only if you want it: a flat route at 105–145 W."},
     {"date": "2026-12-25", "sport": "rest", "app": "none", "title": "Christmas", "minutes": 0, "venue": "home", "status": "planned", "note": "Off. Merry Christmas."},
-    {"date": "2026-12-26", "sport": "bike", "app": "none", "title": "Zwift workout, your pick (optional)", "minutes": 60, "venue": "trainer", "status": "planned", "note": "The week's second hard ride, if the day allows. Otherwise an easy walk with the kids."},
+    {"date": "2026-12-26", "sport": "bike", "app": "none", "title": "Zwift workout, your pick (optional)", "minutes": 60, "venue": "trainer", "status": "done", "note": "The week's second hard ride, if the day allows. Otherwise an easy walk with the kids."},
     {"date": "2026-12-27", "sport": "strength", "app": "hevy", "title": "Hevy · Upper body (optional)", "minutes": 25, "venue": "home", "status": "planned", "note": "Short and optional: Hevy → \"Upper body\"."}
   ]
 }
