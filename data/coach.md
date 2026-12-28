@@ -1,9 +1,9 @@
-You found the bike. Six Zwift rides last week: the ramp test, then Threshold Pulls, At/Overs, 8/6/4 Threshold, Endurance Ascent and Knife-edge, about four and a half hours. Plus the Upper body session on Monday. That's more training in one week than any week since October. Love it.
+Christmas week was mostly running: three runs of about an hour each (Monday, Tuesday, Sunday), an easy Zwift ride on Christmas Eve, and 2x15 FTP intervals on Saturday. Only one hard ride, which is exactly the cap. Nice.
 
-**One coaching note:** four of those six were hard workouts. That's a lot of intensity for the first week back on a bike, and it's the fastest way to go flat or get hurt in January. The rule from here: **two hard rides a week, the rest easy** (105–145 W, where you could talk). Easy rides are what build the engine; the hard ones only sharpen it.
+**Two things to fix:** no lifting for two weeks, and running jumped from about one run a week to three hour-long runs. The running is great for the race, but it's the kind of jump that turns into a sore Achilles in January. So this week the runs come down a bit (45 and 65 minutes) and Session A comes first.
 
-**Lifting and running slipped** while you rode: no Session A or B, no run. They protect the back and keep running legs for the race, so each gets a spot this week.
+**New Year's week, and the start of the bike block:** Session A Monday evening, a Zwift workout of your choice Tuesday (the hard one), an easy 45-minute run Wednesday, an easy hour on Zwift New Year's Eve, off New Year's Day, an easy 65-minute long run Saturday, and Upper body Sunday.
 
-**Christmas week:** easy 4 mi Monday (dry), a Zwift workout of your choice Tuesday (rain, hard is fine), Session A Wednesday, an optional easy spin Christmas Eve, Christmas off, an optional second hard ride Saturday, and optional Upper body Sunday.
+**From January:** three rides a week (one hard, two easy, the long one growing toward 90 minutes), two runs (one growing toward 10 miles), one or two lifts.
 
-**January:** the bike block starts properly, built on your FTP (about 192 W).
+**Weight:** one weigh-in so far (191.6). The trend needs about a week of mornings before it says anything.

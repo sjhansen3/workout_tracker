@@ -1,13 +1,13 @@
 {
-  "week_of": "2026-12-21",
+  "week_of": "2026-12-28",
   "phase": 1,
   "days": [
-    {"date": "2026-12-21", "sport": "run", "app": "none", "title": "Easy run", "miles": 4, "minutes": 40, "venue": "outside", "status": "done", "note": "Dry, 30s to low 40s. After lunch. 4 mi, conversational. Record on the fenix."},
-    {"date": "2026-12-22", "sport": "bike", "app": "none", "title": "Zwift workout, your pick", "minutes": 60, "venue": "trainer", "status": "planned", "note": "Rain, so indoors. Pick any Zwift workout, threshold is fine. This is one of the week's two hard rides."},
-    {"date": "2026-12-23", "sport": "strength", "app": "hevy", "title": "Hevy · Session A", "minutes": 30, "venue": "home", "status": "planned", "note": "Open Hevy → \"Session A · Full body\". Legs are welcome back."},
-    {"date": "2026-12-24", "sport": "bike", "app": "none", "title": "Zwift, easy (optional)", "minutes": 45, "venue": "trainer", "status": "done", "note": "Christmas Eve. Only if you want it: a flat route at 105–145 W."},
-    {"date": "2026-12-25", "sport": "rest", "app": "none", "title": "Christmas", "minutes": 0, "venue": "home", "status": "planned", "note": "Off. Merry Christmas."},
-    {"date": "2026-12-26", "sport": "bike", "app": "none", "title": "Zwift workout, your pick (optional)", "minutes": 60, "venue": "trainer", "status": "done", "note": "The week's second hard ride, if the day allows. Otherwise an easy walk with the kids."},
-    {"date": "2026-12-27", "sport": "strength", "app": "hevy", "title": "Hevy · Upper body (optional)", "minutes": 25, "venue": "home", "status": "planned", "note": "Short and optional: Hevy → \"Upper body\"."}
+    {"date": "2026-12-28", "sport": "strength", "app": "hevy", "title": "Hevy · Session A", "minutes": 35, "venue": "home", "status": "planned", "note": "Two weeks without lifting, so this one matters most this week. Evening, after Luca's appointment. Hevy → \"Session A · Full body\"."},
+    {"date": "2026-12-29", "sport": "bike", "app": "none", "title": "Zwift workout, your pick", "minutes": 60, "venue": "trainer", "status": "planned", "note": "The week's hard ride. Threshold or FTP intervals, your choice."},
+    {"date": "2026-12-30", "sport": "run", "app": "none", "title": "Easy run", "miles": 4, "minutes": 45, "venue": "outside", "status": "planned", "note": "Dry, 30s to low 40s. Easy, conversational. 45 min, not an hour."},
+    {"date": "2026-12-31", "sport": "bike", "app": "none", "title": "Zwift, easy", "minutes": 60, "venue": "trainer", "status": "planned", "note": "New Year's Eve. Flat route, 105–145 W, the whole hour easy."},
+    {"date": "2027-01-01", "sport": "rest", "app": "none", "title": "New Year's Day", "minutes": 0, "venue": "home", "status": "planned", "note": "Off. Happy New Year."},
+    {"date": "2027-01-02", "sport": "run", "app": "none", "title": "Long run, easy", "miles": 6, "minutes": 65, "venue": "outside", "status": "planned", "note": "Mild, mid-40s. 65 min, the slowest run of the week. Midday."},
+    {"date": "2027-01-03", "sport": "strength", "app": "hevy", "title": "Hevy · Upper body", "minutes": 25, "venue": "home", "status": "planned", "note": "Short. Hevy → \"Upper body\"."}
   ]
 }

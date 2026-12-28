@@ -116,11 +116,18 @@ date,sport,app,title,minutes,venue,status,rpe,note
 2026-12-19,bike,none,Zwift - 05. Endurance Ascent,45,trainer,done,,unplanned Strava: Zwift - 05. Endurance Ascent
 2026-12-20,bike,none,Zwift - Knife-edge,20,trainer,done,,unplanned Strava: Zwift - Knife-edge
 2026-12-21,run,none,Easy run,60,outside,done,,Strava: Afternoon Run
-2026-12-22,bike,none,"Zwift workout, your pick",60,trainer,planned,,
-2026-12-23,strength,hevy,Hevy · Session A,30,home,planned,,
+2026-12-22,bike,none,"Zwift workout, your pick",60,trainer,skipped,,ran instead (63 min)
+2026-12-23,strength,hevy,Hevy · Session A,30,home,skipped,,nothing in Hevy
 2026-12-24,bike,none,"Zwift, easy (optional)",41,trainer,done,,Strava: Zwift - Zwift Academy Road: Workout 1 | Aerobic Conditioning
-2026-12-25,rest,none,Christmas,0,home,planned,,
+2026-12-25,rest,none,Christmas,0,home,done,,
 2026-12-26,bike,none,"Zwift workout, your pick (optional)",56,trainer,done,,Strava: Zwift - 2x15 FTP Intervals
-2026-12-27,strength,hevy,Hevy · Upper body (optional),25,home,planned,,
+2026-12-27,strength,hevy,Hevy · Upper body (optional),25,home,skipped,,ran instead (66 min)
 2026-12-22,run,none,Afternoon Run,63,outside,done,,unplanned Strava: Afternoon Run
 2026-12-27,run,none,Afternoon Run,66,outside,done,,unplanned Strava: Afternoon Run
+2026-12-28,strength,hevy,Hevy · Session A,35,home,planned,,
+2026-12-29,bike,none,"Zwift workout, your pick",60,trainer,planned,,
+2026-12-30,run,none,Easy run,45,outside,planned,,
+2026-12-31,bike,none,"Zwift, easy",60,trainer,planned,,
+2027-01-01,rest,none,New Year's Day,0,home,planned,,
+2027-01-02,run,none,"Long run, easy",65,outside,planned,,
+2027-01-03,strength,hevy,Hevy · Upper body,25,home,planned,,

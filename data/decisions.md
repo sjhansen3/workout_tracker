@@ -127,3 +127,10 @@
 - Phase 2 (bike block) starts 1 Jan; it's half-started already.
 - 26 Dec: weight tracking starts at 191.6 lb (up from 180 reported in October). Steve: "I wanna do this in a statistically relevant and healthy way." Daily weigh-ins under the same conditions, judged only by a smoothed trend (EWMA α=0.1) and a 14-day weekly rate. Target 0.5–1 lb/week; goal revised from 170 by April (too fast from 191.6) to about 180 by April, 175 by race season.
 - 26 Dec: Steve open to 1–2 weeks of calorie counting to calibrate, and leaning to Function Health (has One Medical). Advice: ask One Medical for a targeted panel first (lipids + ApoB, Lp(a) once, A1c, CMP, CBC, ferritin/iron, TSH, vitamin D given the November low mood); if he does Function, review results with a One Medical clinician before acting on any flag. Calorie counting proposed for 5–18 Jan, pending his yes.
+
+## 2026-12-27 (Sunday review, automatic)
+- Sync dispatched by hand. Strava: runs Mon 60 min, Tue 63 min, Sun 66 min; Zwift Thu Academy aerobic 41 min (easy, HR 117), Sat 2x15 FTP Intervals 56 min (the one hard ride). Hevy: nothing; Sessions A and Upper body skipped, so no lifting since 14 Dec. Tue's Zwift workout skipped (ran instead).
+- Phase 1 close-out: 10 weeks of 4+ sessions, missed. KICKR set up and FTP done (192 W), hit. 15 easy miles a week, roughly hit this week (3 hours of running).
+- Decision: progress into phase 2 on the bike, hold running, restore lifting. Running jumped from ~1 to 3 hour-long runs in a week, so running time holds and grows no more than ~10% a week. Week: Session A Mon, Zwift hard Tue, easy run 45 Wed, Zwift easy 60 Thu, New Year's Day off, long easy run 65 Sat, Upper body Sun.
+- PLAN.md phase 2 rewritten for Zwift (TrainerRoad dropped 10 Dec).
+- Weight: one weigh-in logged (191.6, 26 Dec); no trend yet.
