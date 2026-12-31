@@ -5,35 +5,35 @@ X-WR-CALNAME:Training
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
 UID:2026-12-28-strength@training-hq
-DTSTAMP:20261231T175324Z
+DTSTAMP:20261231T193032Z
 DTSTART;VALUE=DATE:20261228
 SUMMARY:Hevy · Session A · 35 min · home
 DESCRIPTION:Hevy Two weeks without lifting\, so this one matters most this week. Evening\, after Luca's appointment. Hevy → "Session A · Full body".
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-bike@training-hq
-DTSTAMP:20261231T175324Z
+DTSTAMP:20261231T193032Z
 DTSTART;VALUE=DATE:20261229
 SUMMARY:Zwift workout\, your pick · 60 min · trainer
 DESCRIPTION:none The week's hard ride. Threshold or FTP intervals\, your choice.
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-strength@training-hq
-DTSTAMP:20261231T175324Z
+DTSTAMP:20261231T193032Z
 DTSTART;VALUE=DATE:20261231
-SUMMARY:Hevy · Session A + pull-ups · 60 min · home
+SUMMARY:Hevy · Session A + pull-ups · 50 min · home
 DESCRIPTION:Hevy Feeling better and the pull-up bar is up. Hevy → "Session A · Full body": four pairs\, about an hour.
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-02-run@training-hq
-DTSTAMP:20261231T175324Z
+DTSTAMP:20261231T193032Z
 DTSTART;VALUE=DATE:20270102
 SUMMARY:Long run\, easy · 6 mi · outside
 DESCRIPTION:none Mild\, mid-40s. 65 min\, the slowest run of the week. Midday.
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-03-strength@training-hq
-DTSTAMP:20261231T175324Z
+DTSTAMP:20261231T193032Z
 DTSTART;VALUE=DATE:20270103
 SUMMARY:Hevy · Upper body · 25 min · home
 DESCRIPTION:Hevy Short. Hevy → "Upper body".

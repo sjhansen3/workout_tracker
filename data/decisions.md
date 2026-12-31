@@ -136,3 +136,4 @@
 - Weight: one weigh-in logged (191.6, 26 Dec); no trend yet.
 - Wed 30 Dec: Steve feels "pretty shit, headache and such". Today off; Thu optional easy 30 on Zwift only if he wakes up normal; rest if fever, aches or chest symptoms. Nothing made up. Saturday's long run decided Friday.
 - Thu 31 Dec: feeling better; pull-up bar is up. Steve wants an hour of lifting. Session A grows to four pairs: added band pull-ups (3×6) + light dumbbell RDL (35 lb, 3×10) as pair D. Same weights otherwise (first full lift since 24 Nov).
+- Thu 31 Dec: Session A done, 50 min. Everything clean at the same weights; band pull-ups 3/3/3 on the thickest band, "really hard". Pull-up progression: stack two bands, 4×3 clean, plus 2 slow negatives on the last set; drop a band once 4×5 is clean. No purchase needed yet. Goblet squat, bench, row ready to go up next session.
