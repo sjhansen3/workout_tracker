@@ -135,3 +135,4 @@
 - PLAN.md phase 2 rewritten for Zwift (TrainerRoad dropped 10 Dec).
 - Weight: one weigh-in logged (191.6, 26 Dec); no trend yet.
 - Wed 30 Dec: Steve feels "pretty shit, headache and such". Today off; Thu optional easy 30 on Zwift only if he wakes up normal; rest if fever, aches or chest symptoms. Nothing made up. Saturday's long run decided Friday.
+- Thu 31 Dec: feeling better; pull-up bar is up. Steve wants an hour of lifting. Session A grows to four pairs: added band pull-ups (3×6) + light dumbbell RDL (35 lb, 3×10) as pair D. Same weights otherwise (first full lift since 24 Nov).

@@ -2,7 +2,7 @@
   "routine_id": "ec8dc5c6-5ccd-4722-b710-b9864119919f",
   "title": "Session A · Full body",
   "rir": 2,
-  "notes": "Back after three weeks: weights are where you last lifted them. Every set ends with 2 reps left in the tank. Short on time or energy? Do pairs A and B and stop; that counts.",
+  "notes": "Full body, about 50–60 min. Four pairs: A1 then A2, rest, repeat; dead bug to finish. Every set ends with 2 reps left in the tank. Coming off a sick day: if anything feels off, stop after pair B.",
   "exercises": [
     {
       "name": "Goblet Squat",
@@ -50,6 +50,21 @@
       "rest": 60,
       "superset": 2,
       "note": "C2."
+    },
+    {
+      "name": "Pull Up (Band)",
+      "sets": "3x6",
+      "rest": 75,
+      "superset": 3,
+      "note": "D1. The new bar. Band looped over it, foot or knee in it; thick band first. Full hang at the bottom, chin over the bar at the top."
+    },
+    {
+      "name": "Romanian Deadlift (Dumbbell)",
+      "sets": "3x10",
+      "lb": 35,
+      "rest": 75,
+      "superset": 3,
+      "note": "D2. Light. Hips back, dumbbells slide down your thighs, stop when the hamstrings pull."
     },
     {
       "name": "Dead Bug",
