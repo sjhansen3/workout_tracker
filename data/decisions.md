@@ -134,3 +134,4 @@
 - Decision: progress into phase 2 on the bike, hold running, restore lifting. Running jumped from ~1 to 3 hour-long runs in a week, so running time holds and grows no more than ~10% a week. Week: Session A Mon, Zwift hard Tue, easy run 45 Wed, Zwift easy 60 Thu, New Year's Day off, long easy run 65 Sat, Upper body Sun.
 - PLAN.md phase 2 rewritten for Zwift (TrainerRoad dropped 10 Dec).
 - Weight: one weigh-in logged (191.6, 26 Dec); no trend yet.
+- Wed 30 Dec: Steve feels "pretty shit, headache and such". Today off; Thu optional easy 30 on Zwift only if he wakes up normal; rest if fever, aches or chest symptoms. Nothing made up. Saturday's long run decided Friday.

@@ -4,8 +4,8 @@
   "days": [
     {"date": "2026-12-28", "sport": "strength", "app": "hevy", "title": "Hevy · Session A", "minutes": 35, "venue": "home", "status": "planned", "note": "Two weeks without lifting, so this one matters most this week. Evening, after Luca's appointment. Hevy → \"Session A · Full body\"."},
     {"date": "2026-12-29", "sport": "bike", "app": "none", "title": "Zwift workout, your pick", "minutes": 60, "venue": "trainer", "status": "planned", "note": "The week's hard ride. Threshold or FTP intervals, your choice."},
-    {"date": "2026-12-30", "sport": "run", "app": "none", "title": "Easy run", "miles": 4, "minutes": 45, "venue": "outside", "status": "planned", "note": "Dry, 30s to low 40s. Easy, conversational. 45 min, not an hour."},
-    {"date": "2026-12-31", "sport": "bike", "app": "none", "title": "Zwift, easy", "minutes": 60, "venue": "trainer", "status": "planned", "note": "New Year's Eve. Flat route, 105–145 W, the whole hour easy."},
+    {"date": "2026-12-30", "sport": "rest", "app": "none", "title": "Off (feeling rough)", "minutes": 0, "venue": "home", "status": "planned", "note": "Headache, feeling crappy. Water, food, early night. No make-up."},
+    {"date": "2026-12-31", "sport": "rest", "app": "none", "title": "Off, or an easy 30 if you feel fine", "minutes": 0, "venue": "home", "status": "planned", "note": "Only if you wake up feeling normal: 30 min very easy on Zwift. Any fever, aches or chest stuff: rest."},
     {"date": "2027-01-01", "sport": "rest", "app": "none", "title": "New Year's Day", "minutes": 0, "venue": "home", "status": "planned", "note": "Off. Happy New Year."},
     {"date": "2027-01-02", "sport": "run", "app": "none", "title": "Long run, easy", "miles": 6, "minutes": 65, "venue": "outside", "status": "planned", "note": "Mild, mid-40s. 65 min, the slowest run of the week. Midday."},
     {"date": "2027-01-03", "sport": "strength", "app": "hevy", "title": "Hevy · Upper body", "minutes": 25, "venue": "home", "status": "planned", "note": "Short. Hevy → \"Upper body\"."}
